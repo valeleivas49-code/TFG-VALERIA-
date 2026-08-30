@@ -1,0 +1,13 @@
+# Análisis del Avance 2 - tesis de Valeria Leiva Solano
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+pingouin>=0.5
+matplotlib>=3.7
+seaborn>=0.13
+openpyxl>=3.1
+
+# Necesarios para ejecutar el cuaderno dentro de VS Code
+ipykernel>=6.29
+jupyter>=1.0

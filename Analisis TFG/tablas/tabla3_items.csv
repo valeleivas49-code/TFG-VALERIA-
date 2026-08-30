@@ -1,0 +1,16 @@
+﻿Escala,Ítem,Enunciado,M,DE,r ítem-total,Alfa si se elimina
+Fiabilidad,FIA1,La entidad financiera realiza mis transacciones y trámites sin errores.,3.8226600985221677,1.3080401853419095,0.6062794535213277,0.7831073344751558
+Fiabilidad,FIA2,"Cuando la entidad financiera promete resolver algo en cierto plazo, lo cumple.",3.605911330049261,1.223679135133914,0.6561442214447052,0.7309749720525873
+Fiabilidad,FIA3,"Mis solicitudes se resuelven desde la primera vez, sin repetir el trámite.",3.6354679802955663,1.2801311631085863,0.6980011149685386,0.68503748125937
+Capacidad de respuesta,CAP1,El personal de la entidad financiera me atiende con rapidez.,3.5714285714285716,1.296824540820647,0.6110212823351322,0.8105837953376529
+Capacidad de respuesta,CAP2,El personal siempre está dispuesto a ayudarme cuando lo necesito.,3.876847290640394,1.2933975181400117,0.7520686149533827,0.6684008838913595
+Capacidad de respuesta,CAP3,La entidad responde oportunamente mis consultas por los distintos canales.,3.684729064039409,1.3420515182791815,0.6576309755499672,0.7659238525854957
+Seguridad y confianza,SEG1,Me siento seguro(a) al realizar transacciones con esta entidad financiera.,3.9064039408866993,1.2727565680712676,0.794078468613316,0.7643825314687818
+Seguridad y confianza,SEG2,El personal demuestra conocimiento suficiente para resolver mis dudas.,3.832512315270936,1.2552965385119401,0.7287021817771473,0.8247644502719012
+Seguridad y confianza,SEG3,Confío en que mis datos personales y financieros están protegidos por la entidad.,3.773399014778325,1.3379020718499584,0.7118030867837374,0.8422726590039664
+Empatía,EMP1,La entidad me brinda una atención personalizada según mis necesidades.,3.7142857142857144,1.3189940875954447,0.6839758408115125,0.795156407669021
+Empatía,EMP2,El personal comprende mis necesidades específicas como cliente.,3.6995073891625614,1.3362240851137954,0.7378973474162452,0.7424510934085784
+Empatía,EMP3,Los horarios y canales de atención se ajustan a mi disponibilidad.,3.6995073891625614,1.350962163065361,0.6873996822239078,0.7922769084240515
+Satisfacción general,SAT1,"En términos generales, estoy satisfecho(a) con el servicio que recibo.",3.812807881773399,1.2990603982700002,0.7193992266930612,0.7835519983350823
+Satisfacción general,SAT2,El servicio recibido cumple con mis expectativas.,3.7635467980295565,1.3137698878965285,0.6486497701500955,0.8503439701616244
+Satisfacción general,SAT3,Recomendaría esta entidad financiera a un familiar o conocido.,3.8866995073891624,1.3019294300922575,0.7816996602246638,0.7225669854712709

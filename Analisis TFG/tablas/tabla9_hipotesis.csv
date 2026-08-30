@@ -1,0 +1,5 @@
+﻿Hipótesis,Enunciado,r bivariada,p (bivariada),β (modelo múltiple),p (múltiple),Decisión
+H1,La fiabilidad percibida se asocia positivamente con la satisfacción,0.7416417239025538,1.053380024873982e-36,0.08392249440309482,0.17677775858753275,Se acepta parcialmente (efecto bivariado significativo; no significativo al controlar)
+H2,La capacidad de respuesta se asocia positivamente con la satisfacción,0.77531207382465,5.556334779084836e-42,0.25079905958737475,0.0013570231053474792,Se acepta
+H3,La seguridad y la protección de datos se asocian positivamente con la satisfacción,0.8094961078562157,2.2664710507319727e-48,0.36554367044452696,3.83090469329172e-06,Se acepta
+H4,La empatía percibida se asocia positivamente con la satisfacción,0.7775727201387532,2.278889458346172e-42,0.22328331905955673,0.0018014386586134624,Se acepta
